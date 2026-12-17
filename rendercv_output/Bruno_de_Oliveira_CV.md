@@ -1,14 +1,25 @@
 # Bruno de Oliveira's CV
 
 - Phone: +351 962 569 900
-- Email: [brunos.s.oliveira@gmail.com](mailto:brunos.s.oliveira@gmail.com)
-- Location: Lisbon, Portugal
+- Email: [bruno@broliveira.me](mailto:bruno@broliveira.me)
+- Website: [broliveira.me](https://broliveira.me/)
 - LinkedIn: [brunoliveira95](https://linkedin.com/in/brunoliveira95)
 - GitHub: [broliveira95](https://github.com/broliveira95)
 
 
-# About Me
+# Summary
 Senior Azure Platform Engineer with 8+ years of experience designing, building, and operating secure, scalable cloud platforms. Strong expertise in Infrastructure as Code using Bicep, ARM templates, and Terraform, alongside Azure networking, IAM and cloud security, Kubernetes, CI/CD automation, observability, and production operations. Experienced in standardizing reusable infrastructure, improving deployment reliability, troubleshooting production environments, and partnering with development teams to deliver platform capabilities. Microsoft Certified: Azure Solutions Architect Expert.
+
+# Skills
+**Cloud & Infrastructure:** Azure (AKS, ACA, Networking, Key Vault, Storage, IAM/RBAC, etc...), AWS, Cloudflare, Terraform, Bicep, Kubernetes
+
+**DevOps & Tools:** Azure DevOps, GitHub Actions, Jenkins, Docker, Git-based Workflows, GitOps Workflows, Jira, Kanban, Scrum, FluxCD, ArgoCD, Prometheus, Grafana, Datadog, Dynatrace
+
+**Operations:** Incident Response, On-Call Support, Production Troubleshooting, Reliability Engineering
+
+**Programming:** .NET Core, C#, Python, Node.js, Bash, PowerShell, SQL Server, PostgreSQL, MongoDB, Java, Kotlin, JavaScript, C++
+
+**Languages:** Portuguese (Native), English (Professional Working), French (Elementary), Spanish (Elementary)
 
 # Experience
 ## **Valtech**, Senior Cloud Engineer
@@ -19,27 +30,29 @@ Dec 2022 – present
 
 
 
-3 years 11 months
+4 years 1 month
 
-- Contribute to cloud architecture decisions and platform engineering practices for customer environments.
+- Contribute to cloud architecture decisions and platform engineering practices for 15+ clients across 7 countries.
 
-- Designed and deployed standardized Infrastructure and Policy as Code patterns using Bicep, ARM templates, and Terraform, creating modular, reusable foundations for multi-region Azure environments and enabling self-service for development teams.
+- Own the Azure infrastructure architecture and Terraform IaC for an agentic AI platform built from scratch, provisioning isolated, secure, reproducible customer environments.
 
-- Architect and operate Azure workloads across AKS, Azure Container Apps, Azure Functions, and App Services, with a focus on scalability, resilience, and secure operations.
+- Build reusable Terraform modules and GitHub-based IaC delivery on Azure Container Apps and AKS that teams consume directly, enabling self-service across multiple projects.
+
+- Design and deploy standardized Infrastructure and Policy as Code patterns using Bicep, ARM templates, and Terraform, creating reusable foundations for multi-region Azure environments.
+
+- Operate and maintain dozens of AKS clusters and a large estate of container apps, alongside Azure Functions, App Services, and GPU-backed Container Apps running lightweight LLMs, with a focus on scalability, resilience, and secure operations.
 
 - Improve cloud security across Azure environments using IAM and RBAC, Azure Key Vault for secrets management, and secure network configuration.
 
-- Engineer Azure networking topologies, including Hub-and-Spoke architectures and Virtual Machine Scale Sets (VMSS), for global client projects.
+- Engineer Azure networking topologies, including Hub-and-Spoke architectures and Virtual Machine Scale Sets (VMSS) for global client projects.
 
-- Develop and optimize CI/CD pipelines using Azure DevOps and GitHub Actions, integrating infrastructure deployments to improve delivery lead times and release reliability.
+- Work across hundreds of CI/CD pipelines in Azure DevOps and GitHub Actions, optimizing runtimes and integrating infrastructure deployments to improve release reliability.
 
 - Partner directly with customer engineering teams to design, implement, troubleshoot, and deliver production infrastructure changes aligned with platform and business goals.
 
 - Implement monitoring and operational dashboards with Prometheus and Grafana to improve platform visibility, alerting, and incident response.
 
-- Participate in a 24/7 on-call rotation, leading production incident response and remediation to protect uptime and SLA commitments across customer environments.
-
-- Support AI-related product initiatives, using AI-assisted development practices to accelerate implementation and improve engineering efficiency.
+- Participate in a 24/7 on-call rotation, leading production incident response and remediation to protect uptime and client SLAs.
 
 
 
@@ -79,24 +92,6 @@ Jan 2021 – Jan 2022
 
 
 
-## **Wide Open West**, Software Engineer
-
-Denver, CO
-
-Nov 2019 – Jan 2021
-
-
-
-1 year 3 months
-
-- Automated internal processes for cable, high-speed data, and voice installation services for the 6th largest US cable operator.
-
-- Built and maintained AWS-based pipelines and backend services using Node.js and Jenkins.
-
-- Contributed to architectural discussions and designed system diagrams to improve automation efficiency.
-
-
-
 ## **InnoWave**, Developer (Lead Backend)
 
 Lisbon, Portugal
@@ -107,9 +102,11 @@ Sept 2018 – Jan 2021
 
 2 years 5 months
 
-- Acted as Lead Backend Developer for "InnGage", an internal gamification product.
+- Acted as Lead Backend Developer for "InnGage", an internal gamification product, developing full-stack solutions with .NET Core, SQL Server, and mobile (Android) frameworks.
 
-- Developed full-stack solutions utilizing .NET Core, SQL Server, and mobile (Android) frameworks.
+- Contract assignment at Wide Open West (Denver, CO, Nov 2019 to Jan 2021), the 6th largest US cable operator, automating internal processes for cable, high-speed data, and voice installation services.
+
+- Built and maintained AWS-based pipelines and backend services using Node.js and Jenkins, and contributed to architectural discussions and system diagrams.
 
 
 
@@ -141,6 +138,34 @@ Sept 2013 – Sept 2018
 
 
 
+# Certifications
+## **AZ-305: Microsoft Certified: Azure Solutions Architect Expert** - [Verify credential](https://learn.microsoft.com/api/credentials/share/en-us/broliveira95/E06927A2ECEA64C9?sharingId=4BA73CC3FC18E2F6)
+
+
+
+## **AZ-400: Microsoft Certified: DevOps Engineer Expert** - [Verify credential](https://learn.microsoft.com/api/credentials/share/en-us/broliveira95/A6949077E126F130?sharingId=4BA73CC3FC18E2F6)
+
+
+
+## **AZ-104: Microsoft Certified: Azure Administrator Associate** - [Verify credential](https://learn.microsoft.com/api/credentials/share/en-us/broliveira95/4C358EB387FB4A74?sharingId=4BA73CC3FC18E2F6)
+
+
+
+## **AZ-900: Microsoft Certified: Azure Fundamentals** - [Verify credential](https://learn.microsoft.com/api/credentials/share/en-us/broliveira95/E62E334FAD9241BE?sharingId=4BA73CC3FC18E2F6)
+
+
+
+## **CCDV-F: Claude Certified Developer, Foundations (Anthropic)** - [Verify credential](https://www.credly.com/badges/e6080ca3-b7da-4dec-9f9e-510ddec74abf/public_url)
+
+
+
+# Training
+- 2024 - Certified Kubernetes Administrator (CKA) Preparation Course (Udemy)
+
+- 2023 - Terraform on Azure (Udemy)
+
+- 2020 - Introduction to Docker Containers (InnoWave)
+
 # Community Leadership
 ## **Azure & AI User Group Portugal**, Organizer
 
@@ -148,62 +173,13 @@ Portugal
 
 Sept 2024 – present
 
-- Co-organize community meetups and knowledge-sharing sessions focused on Azure, AI, and cloud-native practices.
-
-- Coordinate event planning, speaker alignment, and session topics with community and partner stakeholders.
-
-- Promote practical learning through talks and discussions on platform engineering, DevOps, and responsible AI adoption.
-
-- Support community growth by encouraging peer networking and experience sharing across different seniority levels.
+- Co-organize community meetups and the annual Global Azure Portugal event (200+ attendees) on Azure, AI, and cloud-native practices, coordinating speakers, session topics, and partners.
 
 - Speaker, Global Azure Portugal (May 2025): "Kill the Secrets, Keep the State: Terraform CI with GitHub Actions", covering secretless OIDC authentication to Azure, remote Terraform state, and tflint/tfsec checks in CI.
 
 - Speaker, AZUGPT Meetup (Mar 2025): "Taming the AI Beast: Running Models Without the Overhead", covering containerized and GPU-backed AI workloads on Azure Container Apps.
 
 
-
-# Certifications
-## **Microsoft Certified: Azure Solutions Architect Expert**
-
-[Verify credential](https://learn.microsoft.com/api/credentials/share/en-us/broliveira95/E06927A2ECEA64C9?sharingId=4BA73CC3FC18E2F6)
-
-
-
-## **Microsoft Certified: DevOps Engineer Expert**
-
-[Verify credential](https://learn.microsoft.com/api/credentials/share/en-us/broliveira95/A6949077E126F130?sharingId=4BA73CC3FC18E2F6)
-
-
-
-## **Microsoft Certified: Azure Administrator Associate**
-
-[Verify credential](https://learn.microsoft.com/api/credentials/share/en-us/broliveira95/4C358EB387FB4A74?sharingId=4BA73CC3FC18E2F6)
-
-
-
-## **Microsoft Certified: Azure Fundamentals**
-
-[Verify credential](https://learn.microsoft.com/api/credentials/share/en-us/broliveira95/E62E334FAD9241BE?sharingId=4BA73CC3FC18E2F6)
-
-
-
-# Skills
-**Cloud & Infrastructure:** Azure (AKS, ACA, Networking, Key Vault, Storage, IAM/RBAC, etc...), AWS, Cloudflare, Terraform, Bicep, Kubernetes
-
-**DevOps & Tools:** Azure DevOps, GitHub Actions, Jenkins, Docker, Git-based Workflows, GitOps Workflows, Jira, Kanban, Scrum, FluxCD, ArgoCD, Prometheus, Grafana, Datadog, Dynatrace
-
-**Operations:** Incident Response, On-Call Support, Production Troubleshooting, Reliability Engineering
-
-**Programming:** .NET Core, C#, Python, Node.js, Bash, PowerShell, SQL Server, PostgreSQL, MongoDB, Java, Kotlin, JavaScript, C++
-
-**Languages:** Portuguese (Native), English (Professional Working), French (Elementary), Spanish (Elementary)
-
-# Training
-- 2024 - Certified Kubernetes Administrator (CKA) Preparation Course (Udemy)
-
-- 2023 - AZ-900 Preparation Course (Udemy)
-
-- 2023 - Terraform on Azure (Udemy)
 
 # Publications
 ## **Battery-free sensors with wireless capabilities for soft and biocompatible monitoring**
