@@ -12,3 +12,7 @@ Thumbs.db
 # Local tool caches
 .mypy_cache/
 .pytest_cache/
+
+# Local renders (rendercv render resume.yaml -o local_output).
+# rendercv_output/ is owned by the GitHub Action and must stay tracked.
+local_output/
