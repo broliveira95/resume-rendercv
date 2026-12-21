@@ -81,7 +81,7 @@
   date: datetime(
     year: 2026,
     month: 12,
-    day: 17,
+    day: 21,
   ),
 )
 
@@ -101,7 +101,7 @@
 
 == Summary
 
-Senior Azure Platform Engineer with 8+ years of experience designing, building, and operating secure, scalable cloud platforms. Strong expertise in Infrastructure as Code using Bicep, ARM templates, and Terraform, alongside Azure networking, IAM and cloud security, Kubernetes, CI\/CD automation, observability, and production operations. Experienced in standardizing reusable infrastructure, improving deployment reliability, troubleshooting production environments, and partnering with development teams to deliver platform capabilities. Microsoft Certified: Azure Solutions Architect Expert.
+Senior Azure Platform Engineer with 8+ years building and running cloud platforms. Day to day: Infrastructure as Code (Bicep, ARM templates, Terraform), Azure networking, IAM and cloud security, Kubernetes, CI\/CD automation, observability and production operations. I standardize reusable infrastructure, troubleshoot production environments and work with development teams to ship platform capabilities. Microsoft Certified: Azure Solutions Architect Expert.
 
 == Skills
 
@@ -125,21 +125,21 @@ Senior Azure Platform Engineer with 8+ years of experience designing, building, 
 
     - Own the Azure infrastructure architecture and Terraform IaC for an agentic AI platform built from scratch, provisioning isolated, secure, reproducible customer environments.
 
-    - Build reusable Terraform modules and GitHub-based IaC delivery on Azure Container Apps and AKS that teams consume directly, enabling self-service across multiple projects.
+    - Build reusable Terraform modules and GitHub-based IaC delivery on Azure Container Apps and AKS that teams consume directly, so multiple projects can self-serve.
 
-    - Design and deploy standardized Infrastructure and Policy as Code patterns using Bicep, ARM templates, and Terraform, creating reusable foundations for multi-region Azure environments.
+    - Design and deploy standardized Infrastructure and Policy as Code patterns using Bicep, ARM templates, and Terraform, as reusable foundations for multi-region Azure environments.
 
-    - Operate and maintain dozens of AKS clusters and a large estate of container apps, alongside Azure Functions, App Services, and GPU-backed Container Apps running lightweight LLMs, with a focus on scalability, resilience, and secure operations.
+    - Operate and maintain dozens of AKS clusters and a large estate of container apps, alongside Azure Functions, App Services, and GPU-backed Container Apps running lightweight LLMs.
 
     - Improve cloud security across Azure environments using IAM and RBAC, Azure Key Vault for secrets management, and secure network configuration.
 
     - Engineer Azure networking topologies, including Hub-and-Spoke architectures and Virtual Machine Scale Sets (VMSS) for global client projects.
 
-    - Work across hundreds of CI\/CD pipelines in Azure DevOps and GitHub Actions, optimizing runtimes and integrating infrastructure deployments to improve release reliability.
+    - Work across hundreds of CI\/CD pipelines in Azure DevOps and GitHub Actions, optimizing runtimes and wiring infrastructure deployments into them for more reliable releases.
 
-    - Partner directly with customer engineering teams to design, implement, troubleshoot, and deliver production infrastructure changes aligned with platform and business goals.
+    - Partner directly with customer engineering teams to design, implement, troubleshoot, and deliver production infrastructure changes.
 
-    - Implement monitoring and operational dashboards with Prometheus and Grafana to improve platform visibility, alerting, and incident response.
+    - Implement monitoring and operational dashboards with Prometheus and Grafana for platform visibility, alerting, and incident response.
 
     - Participate in a 24\/7 on-call rotation, leading production incident response and remediation to protect uptime and client SLAs.
 
@@ -162,9 +162,9 @@ Senior Azure Platform Engineer with 8+ years of experience designing, building, 
 
     - Developed features for European Funds applications using .NET, C\#, and SQL Server for government and public institutions.
 
-    - Managed application lifecycle and Azure cloud resources to improve release reliability and delivery coordination in public-sector environments.
+    - Managed the application lifecycle and the Azure resources behind public-sector releases.
 
-    - Collaborated on the Funds Grants team to support digital transformation for large-scale public grant applications.
+    - Worked on the Funds Grants team on large-scale public grant applications.
 
   ],
   [
@@ -187,7 +187,7 @@ Senior Azure Platform Engineer with 8+ years of experience designing, building, 
 
     - Maintained and optimized Jenkins and Azure deployment pipelines to accelerate onboarding of new client projects.
 
-    - Managed SQL Server and MongoDB data persistence and migration to improve data continuity during rollouts.
+    - Managed SQL Server and MongoDB persistence and migrations so data stayed consistent during rollouts.
 
   ],
   [
